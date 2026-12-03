@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Slab;font-weight:800;src:url(node_modules/@fontsource/roboto-slab/files/roboto-slab-latin-800-normal.woff2)}
+@font-face{font-family:Slab;font-weight:700;src:url(node_modules/@fontsource/roboto-slab/files/roboto-slab-latin-700-normal.woff2)}
+@font-face{font-family:Hand;font-weight:700;src:url(node_modules/@fontsource/caveat/files/caveat-latin-700-normal.woff2)}
+@font-face{font-family:Pop;font-weight:500;src:url(node_modules/@fontsource/poppins/files/poppins-latin-500-normal.woff2)}
+@font-face{font-family:Pop;font-weight:600;src:url(node_modules/@fontsource/poppins/files/poppins-latin-600-normal.woff2)}
+@font-face{font-family:Mono;font-weight:500;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2)}
+@font-face{font-family:Cap;font-weight:500;src:url(node_modules/@fontsource/hind/files/hind-devanagari-500-normal.woff2);unicode-range:U+0900-097F,U+200C-200D,U+25CC}
+@font-face{font-family:Cap;font-weight:500;src:url(node_modules/@fontsource/poppins/files/poppins-latin-500-normal.woff2);unicode-range:U+0000-08FF,U+2000-24FF}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1280px;height:720px;overflow:hidden;font-family:Pop,sans-serif;color:#1d1d1b}
+.bg{position:absolute;inset:0;opacity:0}
+.bg.paper{background:#e9e8e4}.bg.yellow{background:#f0b400}.bg.dark{background:#0d0d0d}
+.bg.paper:after,.bg.yellow:after{content:"";position:absolute;inset:0;opacity:.35;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .22 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.bg.dark .star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;opacity:.7}
+#hdr{position:absolute;left:24px;top:16px;display:flex;align-items:center;gap:8px;font:600 12px Pop;z-index:5}
+#hdr i{width:10px;height:10px;background:#ff5b1f;display:inline-block;margin-right:2px}
+#hdr span{opacity:.75}
+#tabs{position:absolute;right:24px;top:13px;display:flex;gap:5px;z-index:5}
+#tabs span{font:600 11px Pop;padding:3px 8px;border:1px solid currentColor;border-radius:2px;opacity:.5}
+#tabs span.on{background:#111;color:#fff;border-color:#111;opacity:1}#tabs span.past{opacity:.85}
+#sec{position:absolute;left:24px;top:40px;font:800 23px Slab;z-index:5;display:flex;gap:8px;align-items:baseline}
+#sec .n{color:#f0b400;-webkit-text-stroke:1.2px #111}
+.ondark{color:#f4f1ea}.ondark #tabs span.on{background:#fff;color:#111;border-color:#fff}
+.slide{position:absolute;inset:0;opacity:0}.it{opacity:0}
+.card{background:#faf8f2;box-shadow:0 2px 0 rgba(0,0,0,.08),0 12px 26px rgba(0,0,0,.2);padding:18px 20px;position:relative}
+.card.y{background:#fdf1c4}
+.tape{position:absolute;top:-11px;left:50%;width:84px;height:22px;margin-left:-42px;background:rgba(235,225,190,.9);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.num{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;font:700 13px Slab;color:#111;margin-right:9px;flex:none}
+.c1{background:#f0b400}.c2{background:#2bb3a3}.c3{background:#e4572e}.c4{background:#6c8ff0}
+.card h3{font:700 21px/1.2 Slab;color:#111;display:flex;align-items:center}
+.card p{font:600 15px/1.35 Pop;color:#333;margin-top:7px}
+.row{position:absolute;left:0;right:0;top:150px;display:flex;flex-wrap:wrap;justify-content:center;gap:22px 18px;padding:0 60px}
+.row .card{width:280px;min-height:140px}.row.n4 .card{width:265px}
+.flow{position:absolute;left:0;right:0;top:175px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:34px 0;padding:0 40px}
+.flow .card{width:196px;min-height:86px;padding:13px 15px}.flow .card h3{font-size:17px}.flow .card p{font-size:13px}
+.flow .ln{width:28px;height:3px;background:#111}.ondark .flow .ln{background:#f4f1ea}
+.sheet{position:absolute;left:50%;top:138px;transform:translateX(-50%) rotate(-.6deg);width:1000px;background:#faf8f2;box-shadow:0 2px 0 rgba(0,0,0,.08),0 16px 34px rgba(0,0,0,.22);padding:32px 38px 26px}
+table{width:100%;border-collapse:collapse}
+th{font:700 16px Slab;text-align:left;padding:6px 10px;border-bottom:2.5px solid #111;color:#111}
+td{font:500 15px/1.35 Mono;padding:9px 10px;border-bottom:1px solid #ddd8cc;vertical-align:top;color:#222}
+td:first-child{font:700 15px Slab}
+tr.on td{background:#f6d978}
+.hand{font:700 31px Hand;color:#111;margin-bottom:8px}
+.ex p{font:600 21px/1.45 Pop;margin:9px 0;color:#222}
+em{font-style:normal;background:#f6d978;padding:0 4px}
+.chk p{font:600 21px Pop;margin:9px 0;color:#222}.chk p:before{content:"✓  ";font-weight:700}
+.tip{position:absolute;right:110px;bottom:110px;transform:rotate(-4deg)}
+.tip b{display:inline-block;background:#e4572e;color:#fff;font:700 13px Pop;padding:4px 10px;letter-spacing:.05em}
+.tip div{background:#faf8f2;color:#111;font:700 15px Pop;padding:9px 13px;box-shadow:0 6px 14px rgba(0,0,0,.2);margin-top:-2px}
+.ban{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%) skewX(-6deg);background:#111;color:#f0b400;font:800 42px Slab;padding:12px 28px;white-space:nowrap}
+.ban em{background:none;color:#fff;padding:0}
+.bansub{position:absolute;left:0;right:0;top:57%;text-align:center;font:700 32px Hand;color:#111}
+.ondark .bansub{color:#f4f1ea}
+.shape1{position:absolute;left:115px;top:60px;width:230px;height:250px;background:#2bb3a3;transform:rotate(-3deg)}
+.shape2{position:absolute;left:480px;top:255px;width:260px;height:140px;background:#f0b400;transform:rotate(3deg)}
+.board{position:absolute;left:180px;top:70px;width:620px;height:370px;background:#8f8a80;border:12px solid #222;box-shadow:0 20px 34px rgba(0,0,0,.28)}
+.board:after{content:"";position:absolute;inset:0;opacity:.35;background-image:radial-gradient(#5d5850 1px,transparent 1.5px);background-size:7px 7px}
+.note{position:absolute;width:112px;height:100px;background:#faf8f2;padding:10px;z-index:2;box-shadow:0 5px 10px rgba(0,0,0,.28)}
+.note b{font:800 19px Slab;display:block}.note small{font:600 10.5px/1.2 Pop;display:block;margin-top:3px}
+.note i{position:absolute;bottom:9px;left:8px;font:700 9.5px Pop;font-style:normal;background:#f0b400;padding:2px 6px;transform:skewX(-8deg)}
+.note:before{content:"";position:absolute;top:-5px;left:50%;width:11px;height:11px;border-radius:50%;margin-left:-5px;background:var(--pin)}
+.string{position:absolute;left:100px;top:470px;width:600px;height:26px;border-bottom:2px solid #222;border-radius:0 0 50% 50%}
+.bigtitle{position:absolute;left:850px;top:150px;width:380px}
+.bigtitle .tg{display:inline-block;font:700 13px Pop;background:#f0b400;padding:4px 10px;transform:skewX(-8deg);margin-bottom:12px}
+.bigtitle h1{font:800 44px/1.1 Slab;color:#111}
+.bigtitle p{font:700 26px/1.2 Hand;margin-top:14px;color:#333}
+.chcard{position:absolute;left:330px;top:230px;display:flex;align-items:center;gap:22px}
+.chcard .n{font:800 120px Slab;color:#f0b400;-webkit-text-stroke:2.5px #111}
+.chcard h1{font:800 70px Slab;color:#111;max-width:760px;line-height:1.05}
+.chcard .tg{position:absolute;left:6px;top:150px;font:700 15px Pop;background:#f0b400;padding:5px 11px;transform:skewX(-8deg);color:#111;white-space:nowrap}
+.ondark .chcard h1{color:#f4f1ea}
+#cap{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);max-width:820px;background:#fff;color:#222;font:500 19px/1.45 Cap;padding:8px 22px;text-align:center;box-shadow:0 1px 3px rgba(0,0,0,.15);z-index:6}
+#cap:empty{display:none}
+</style></head><body>
+<div id="bgs"></div><div id="stage"></div>
+<div id="hdr"><i></i><b>SEMCRASHER</b><span id="crumb"></span></div><div id="tabs"></div><div id="sec"></div>
+<div id="cap"></div>
+<script>
+let TL=null;const BGS=['paper','yellow','paper','dark','paper','yellow'];
+const esc=s=>String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const fmt=s=>esc(s).replace(/\*(.+?)\*/g,'<em>$1</em>');
+const rot=j=>[-1.2,.8,-.5,1.1,-.9,.6][j%6];
+function build(tl){TL=tl;document.getElementById('crumb').textContent=tl.crumb;
+ const bgs=document.getElementById('bgs');
+ BGS.forEach(b=>{const d=document.createElement('div');d.className='bg '+b;if(b==='dark'){let h='';let r=7;for(let i=0;i<160;i++){r=(r*9301+49297)%233280;const x=r/233280*1280;r=(r*9301+49297)%233280;const y=r/233280*720;h+=`<i class="star" style="left:${x}px;top:${y}px"></i>`}d.innerHTML=h}bgs.appendChild(d)});
+ document.getElementById('tabs').innerHTML=tl.chapters.map((c,i)=>`<span>${esc(c.short)}</span>`).join('');
+ const st=document.getElementById('stage');
+ tl.slides.forEach((s,i)=>{const d=document.createElement('div');d.className='slide';d.id='s'+i;let h='';
+  if(s.k==='board'){const pins=['#e4572e','#2bb3a3','#f0b400','#6c8ff0','#e4572e','#2bb3a3'];
+   const pos=[[30,24],[176,20],[322,26],[468,20],[100,196],[250,192],[400,198]];
+   h=`<div class="shape1 it" data-i="0"></div><div class="shape2 it" data-i="0"></div><div class="board it" data-i="0">`+tl.chapters.map((c,j)=>`<div class="note" style="left:${pos[j][0]}px;top:${pos[j][1]}px;transform:rotate(${rot(j)*2}deg);--pin:${pins[j%6]}"><b>Q${j+1}</b><small>${esc(c.title)}</small>${c.asked?`<i>asked ${c.asked}×</i>`:''}</div>`).join('')+`</div><div class="string it" data-i="0"></div><div class="bigtitle it" data-i="1"><div class="tg">${esc(s.tag||'')}</div><h1>${fmt(s.h).replace(/<\/?em>/g,'')}</h1><p>${esc(s.sub||'')}</p></div>`}
+  else if(s.k==='chapter'){h=`<div class="chcard it" data-i="0"><span class="n">${String(s.n).padStart(2,'0')}</span><h1>${esc(s.h)}</h1>${s.asked?`<span class="tg">Q${s.n} · asked ${s.asked}×</span>`:''}</div>`}
+  else if(s.k==='list'){h=`<div class="row n${s.items.length}">`+s.items.map((t,j)=>`<div class="card it ${j===s.items.length-1&&s.items.length>2?'y':''}" data-i="${j+1}" style="transform:rotate(${rot(j)}deg)"><h3><span class="num c${j%4+1}">${j+1}</span>${fmt(t.t)}</h3>${t.d?'<p>'+fmt(t.d)+'</p>':''}</div>`).join('')+'</div>'}
+  else if(s.k==='flow'){h=`<div class="flow">`+s.items.map((t,j)=>(j?`<span class="ln it" data-i="${j+1}"></span>`:'')+`<div class="card it ${j===s.items.length-1?'y':''}" data-i="${j+1}" style="transform:rotate(${rot(j)*.6}deg)"><h3><span style="color:#c98f00;font:800 19px Slab;margin-right:7px">${j+1}</span>${fmt(t.t)}</h3>${t.d?'<p>'+fmt(t.d)+'</p>':''}</div>`).join('')+'</div>'}
+  else if(s.k==='compare'){h=`<div class="sheet it" data-i="0"><div class="tape"></div><table><tr><th>${esc(s.cols[0])}</th><th>${esc(s.cols[1])}</th><th>${esc(s.cols[2])}</th></tr>`+s.items.map((t,j)=>`<tr class="it" data-i="${j+1}"><td>${esc(t.t)}</td><td>${fmt(t.a)}</td><td>${fmt(t.b)}</td></tr>`).join('')+'</table></div>'}
+  else if(s.k==='example'){h=`<div class="sheet ex it" data-i="0"><div class="tape"></div><div class="hand">${esc(s.tag||'Desi example')}: ${esc(s.h).replace(/\*/g,'')}</div>`+s.items.map((t,j)=>`<p class="it" data-i="${j+1}">${fmt(t.t)}</p>`).join('')+'</div>'}
+  else if(s.k==='exam'){h=`<div class="sheet chk it" data-i="0"><div class="tape"></div><div class="hand">So remember: exam me aise likho</div>`+s.items.map((t,j)=>`<p class="it" data-i="${j+1}">${fmt(t.t)}</p>`).join('')+`</div><div class="tip it" data-i="${s.items.length}"><b>EXAM TIP</b><div>Diagram + table = pakke marks</div></div>`}
+  else if(s.k==='punch'||s.k==='title'){h=`<div class="ban it" data-i="0">${fmt(s.h)}</div><div class="bansub it" data-i="1">${esc(s.sub||'')}</div>`}
+  d.innerHTML=h;st.appendChild(d);
+  d.querySelectorAll('.it').forEach(x=>{const c=getComputedStyle(x).transform;x.dataset.base=(c&&c!=='none')?c:''})});}
+const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
+function render(t){let key=[];let cur=0;TL.slides.forEach((s,i)=>{if(t>=s.start)cur=i});
+ const S=TL.slides[cur];const ch=S.chap;const bg=BGS[ch%BGS.length];
+ const pch=cur>0?TL.slides[cur-1].chap:ch;const bp=pch!==ch?ease((t-S.start)/0.5):1;
+ document.querySelectorAll('.bg').forEach((el,i)=>{let o=0;if(i===ch%BGS.length)o=bp;else if(pch!==ch&&i===pch%BGS.length)o=1-bp;el.style.opacity=o.toFixed(3)});
+ document.body.classList.toggle('ondark',bg==='dark');
+ document.querySelectorAll('#tabs span').forEach((e,i)=>{e.className=i===ch?'on':(i<ch?'past':'')});
+ const C=TL.chapters[ch];document.getElementById('sec').innerHTML=S.k==='board'||S.k==='chapter'?'':`<span class="n">${String(ch+1).padStart(2,'0')}</span><span>${esc(C.title)}</span>`;
+ TL.slides.forEach((s,i)=>{const el=document.getElementById('s'+i);let op=0;
+  if(i===cur)op=ease((t-s.start)/0.4);else if(i===cur-1)op=1-ease((t-TL.slides[cur].start)/0.3);
+  el.style.opacity=op.toFixed(3);el.style.display=op>0?'block':'none';
+  if(op>0){const rev=s.rev;el.querySelectorAll('.it').forEach(x=>{const j=+x.dataset.i;const r=rev[Math.min(j,rev.length-1)];const p=ease((t-r)/0.45);
+    x.style.opacity=t>=r?Math.max(p,.001).toFixed(3):'0';x.style.transform=`translateY(${((1-p)*14).toFixed(1)}px) ${x.dataset.base}`;});
+   key.push(i,op.toFixed(2),rev.map(r=>Math.min(1,Math.max(0,(t-r)/0.45)).toFixed(2)).join('/'));}
+ });
+ let cap='';for(const c of TL.caps){if(t>=c[0]&&t<c[1]){cap=c[2];break}}
+ const ce=document.getElementById('cap');if(ce.textContent!==cap)ce.textContent=cap;
+ return key.join('|')+'|'+cap+'|'+bp.toFixed(2);}
+</script></body></html>

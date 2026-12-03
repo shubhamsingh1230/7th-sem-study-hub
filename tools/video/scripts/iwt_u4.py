@@ -1,0 +1,64 @@
+V = dict(key='iwt-u4', title='Internet security and e-commerce', crumb='Semcrasher · IWT · Unit 4', chapters=[
+dict(title='EDI aur e-payments', short='EDI & payments', q=['u4-q1', 'u4-q7'], slides=[
+ dict(k='title', tag='Unit 4 · IWT', h='Security aur e-commerce', sub='Paisa online, chor bhi online. Bachke kaise rehna hai?',
+  say='Unit 4 में स्वागत है। आज online पैसा और online चोर, दोनों की बात। ये unit हर paper में same topics पूछती है, तो ये free marks हैं।'),
+ dict(k='example', h='EDI = *computer se computer kagaz*', tag='Desi example', say='पहला, EDI, Electronic Data Interchange।', items=[
+  dict(t='Pehle: order print, courier, wahan *dobara type*', say='पहले companies order print करती थीं, courier करती थीं, और वहाँ कोई दोबारा type करता था।'),
+  dict(t='EDI: BSP ka system supplier ke system ko *seedha* order bheje', say='EDI में BSP का system supplier के system को सीधा purchase order भेज देता है, standard format में।'),
+  dict(t='Standards: ANSI X12, EDIFACT', say='Standards, ANSI X12 और EDIFACT। फ़ायदे, कागज़ कम, गलती कम, speed ज़्यादा।'),
+ ]),
+ dict(k='flow', h='EDI kaise kaam karta hai', say='EDI का flow।', items=[
+  dict(t='Company A system'), dict(t='EDI translator', d='Standard format'), dict(t='VAN / internet'), dict(t='Partner ka translator'), dict(t='Company B system'),
+ ]),
+ dict(k='list', h='E-payment ke types', say='अब electronic payment के types।', items=[
+  dict(t='Cards', d='Credit / debit + OTP', say='Credit और debit cards।'),
+  dict(t='Net banking', d='NEFT, RTGS, IMPS', say='Net banking, NEFT, RTGS, IMPS।'),
+  dict(t='UPI', d='Chai wale bhaiya bhi lete hain', say='UPI, अब तो चाय वाले भैया भी QR रखते हैं।'),
+  dict(t='E-wallet, e-cash, smart card, e-cheque', say='E wallets, e cash, smart cards, और e cheques।'),
+ ]),
+]),
+dict(title='Virus aur uske types', short='Viruses', q=['u4-q2'], slides=[
+ dict(k='example', h='Virus = *flu*', tag='Desi example', say='Virus, पाँच बार आया।', items=[
+  dict(t='Akela kuch nahi kar sakta, *file se chipakta* hai', say='Computer virus flu जैसा है। अकेला कुछ नहीं कर सकता, किसी file से चिपकता है।'),
+  dict(t='File chali = virus jaaga, *phail gaya*', say='File चली तो virus जागा, और pen drive के साथ दूसरे laptop में फैल गया।'),
+ ]),
+ dict(k='flow', h='Virus ki life cycle', say='Life cycle।', items=[
+  dict(t='Dormant', d='Soya hua', say='Dormant, सोया हुआ।'), dict(t='Propagation', d='Copies banata', say='Propagation, copies बनाता है।'),
+  dict(t='Triggering', d='Kisi event pe jaagta', say='Triggering, किसी event पे जागता है।'), dict(t='Execution', d='Asli nuksaan', say='Execution, असली नुकसान।'),
+ ]),
+ dict(k='list', h='Types of viruses', say='Types।', items=[
+  dict(t='Boot sector', d='Start hote hi', say='Boot sector virus, computer start होते ही।'),
+  dict(t='File infector, macro', d='.exe aur Word macros', say='File infector और macro virus।'),
+  dict(t='Polymorphic', d='Har baar code badle', say='Polymorphic, हर बार अपना रूप बदले, antivirus को चकमा।'),
+  dict(t='Stealth, resident', d='Chhupe, RAM me baithe', say='Stealth छुपता है, resident RAM में बैठ जाता है। बचाव, antivirus, updates, backup, और अनजान attachment मत खोलो।'),
+ ]),
+]),
+dict(title='Firewall', short='Firewall', q=['u4-q3'], slides=[
+ dict(k='example', h='Firewall = *society gate ka guard*', tag='Desi example', say='Firewall।', items=[
+  dict(t='Har aane wale se: *kaun ho, kahan jaana*?', say='Society के gate पे guard हर आने वाले से पूछता है, कौन हो, कहाँ जाना है।'),
+  dict(t='List me naam = andar, warna *bahar*', say='List में नाम है तो अंदर, वरना बाहर।'),
+  dict(t='Firewall har *packet* ko rules se check karta hai', say='Firewall हर packet की source IP, destination IP, port और protocol rules से check करता है।'),
+ ]),
+ dict(k='list', h='Firewall ke types', say='Types, N25 में categories पूछी थीं।', items=[
+  dict(t='Packet filtering', d='IP packet screening, tez, sasta', say='Packet filtering, सिर्फ़ header देखता है।'),
+  dict(t='Stateful inspection', d='Connection ka record', say='Stateful, connection का record रखता है।'),
+  dict(t='Proxy / application gateway', d='Beech ka middleman, sabse secure', say='Proxy या application gateway, बीच का middleman, content भी check करता है।'),
+  dict(t='Next-generation', d='Deep inspection, IPS', say='और next generation firewall।'),
+ ]),
+]),
+dict(title='Security threats', short='Threats', q=['u4-q4', 'u4-q8'], slides=[
+ dict(k='compare', h='Khatra teen jagah', cols=['Jagah', 'Threats', 'Bachaav'], say='Client server security threats। Online order सोचो, चोर तीन जगह घात लगा सकता है।', items=[
+  dict(t='Client (tumhara phone)', a='Virus, Trojan, malicious mobile code, fake apps', b='Antivirus, sandbox, code signing', say='तुम्हारे phone में, virus, Trojan, fake apps।'),
+  dict(t='Channel (raasta)', a='Eavesdropping, tampering, man-in-the-middle', b='Encryption, HTTPS', say='बीच के रास्ते में, data पढ़ लेना या बदल देना, public WiFi पे खासकर।'),
+  dict(t='Server', a='Hacking, SQL injection, DDoS', b='Firewall, patching, input validation', say='और server पे, SQL injection और DDoS, जैसे result वाले दिन college की site बैठ जाती है।'),
+ ]),
+]),
+dict(title='AAA', short='AAA', q=['u4-q5'], slides=[
+ dict(k='example', h='AAA = *college library*', tag='Desi example', say='आख़िरी, AAA।', items=[
+  dict(t='ID card dikhao = *Authentication* (kaun ho)', say='Library के gate पे ID card दिखाओ, ये authentication है, तुम कौन हो।'),
+  dict(t='3 kitaab ka rule = *Authorization* (kya kar sakte)', say='Students तीन किताब ले सकते हैं, teachers दस, ये authorization है।'),
+  dict(t='Register me entry = *Accounting* (kya kiya)', say='Register में entry, किसने क्या कब लिया, ये accounting है। Protocols, RADIUS, TACACS plus, Kerberos।'),
+ ]),
+ dict(k='punch', h='Unit 4 *done*. OTP kisi ko mat batana!', sub='Yeh unit har paper me same topics poochti hai', say='Unit 4 ख़त्म! और हाँ, OTP किसी को मत बताना, चाहे वो खुद को bank manager बोले। All the best!'),
+]),
+])
