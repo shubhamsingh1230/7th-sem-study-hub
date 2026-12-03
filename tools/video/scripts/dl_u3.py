@@ -1,5 +1,5 @@
 V = dict(key='dl-u3', title='Regularization and autoencoders', crumb='Semcrasher · Deep Learning · Unit 3', chapters=[
-dict(title='Autoencoders', short='Autoencoders', q=['u3-q1', 'u3-q6', 'u3-q7'], slides=[
+dict(asked=6, title='Autoencoders', short='Autoencoders', q=['u3-q1', 'u3-q6', 'u3-q7'], slides=[
  dict(k='title', tag='Unit 3 · Deep Learning', h='Regularization aur *autoencoders*', sub='Ratta maarne wale model ko samajhdaar kaise banayein', chips=['Autoencoder', 'Bias-variance', 'Early stopping', 'Augmentation', 'Batch norm'], i='shrink',
   say='Unit 3 में स्वागत है। ये unit एक ही सवाल के चारों तरफ़ घूमती है: model रट्टा ना मारे, सच में सीखे। चलो देखते हैं कैसे।'),
  dict(k='example', h='Autoencoder = *notes ko short points me compress*', i='message-square', tag='Desi example', say='सबसे पक्का topic, autoencoder। पाँच में से पाँच papers में आया है।', items=[
@@ -23,7 +23,7 @@ dict(title='Autoencoders', short='Autoencoders', q=['u3-q1', 'u3-q6', 'u3-q7'], 
   dict(t='Uses', d='Compression, denoising, anomaly detection', i='shield-check', say='Uses: compression, denoising, और anomaly detection, जैसे bank fraud पकड़ना।'),
  ]),
 ]),
-dict(title='Bias-variance aur regularization', short='Bias-variance', q=['u3-q2'], slides=[
+dict(asked=4, title='Bias-variance aur regularization', short='Bias-variance', q=['u3-q2'], slides=[
  dict(k='compare', h='Teen type ke *students*', cols=['Student', 'Kya kiya', 'Matlab'], say='Bias variance tradeoff। तीन students सोचो।', items=[
   dict(t='Pehla', a='Sirf chapter ke naam padhe', b='*High bias*, underfitting', say='पहले ने सिर्फ़ chapter के नाम पढ़े। हर सवाल में वही दो line। ये high bias है, underfitting।'),
   dict(t='Doosra', a='PYQ word-to-word ratte', b='*High variance*, overfitting', say='दूसरे ने PYQ word to word रटे। Same सवाल आए तो full marks, थोड़ा twist तो ज़ीरो। ये high variance है, overfitting।'),
@@ -36,7 +36,7 @@ dict(title='Bias-variance aur regularization', short='Bias-variance', q=['u3-q2'
   dict(t='Data augmentation', d='Zyada variety ka data', i='copy', say='Data augmentation: ज़्यादा variety का data, तो रटना मुश्किल।'),
  ]),
 ]),
-dict(title='Early stopping', short='Early stopping', q=['u3-q8'], slides=[
+dict(asked=2, title='Early stopping', short='Early stopping', q=['u3-q8'], slides=[
  dict(k='example', h='Exam ki raat ka *samajhdaar student*', i='moon', tag='Desi example', say='Early stopping, N25 में अलग से पूछा था।', items=[
   dict(t='Pehle 3 ghante: mock test ke marks *badh rahe*', say='Exam की रात पहले तीन घंटे सब समझ आ रहा है, mock test के marks बढ़ रहे हैं।'),
   dict(t='4th ghante se dimaag thak gaya, marks *girne lage*', say='चौथे घंटे से दिमाग थक गया, बस lines रट रहे हो, mock के marks गिरने लगे।'),
@@ -51,7 +51,7 @@ dict(title='Early stopping', short='Early stopping', q=['u3-q8'], slides=[
   dict(t='Best weights wapas', say='और best weights वापस load करो। Graph में validation loss का U shape और सबसे नीचे वाले point पे लिखो, stop here।'),
  ]),
 ]),
-dict(title='Data augmentation', short='Augmentation', q=['u3-q3'], slides=[
+dict(asked=3, title='Data augmentation', short='Augmentation', q=['u3-q3'], slides=[
  dict(k='example', h='Ek PYQ ko *5 tarah badal ke* practice', i='files', tag='Desi example', say='Data augmentation।', items=[
   dict(t='Sirf 10 PYQ hain', say='तुम्हारे पास सिर्फ़ दस PYQ हैं।'),
   dict(t='Har question ke numbers aur wording badal ke practice', say='तुम हर सवाल के numbers और wording बदल के practice करते हो।'),
@@ -64,7 +64,7 @@ dict(title='Data augmentation', short='Augmentation', q=['u3-q3'], slides=[
   dict(t='Dhyaan', a='6 ghumao toh 9!', b='Meaning na badle', say='पर ध्यान रहे, label नहीं बदलना चाहिए। Digit छह को उल्टा घुमाओ तो नौ बन जाता है!'),
  ]),
 ]),
-dict(title='Batch normalization aur attention', short='Batch norm', q=['u3-q5', 'u3-q4'], slides=[
+dict(asked=3, title='Batch normalization aur attention', short='Batch norm', q=['u3-q5', 'u3-q4'], slides=[
  dict(k='example', h='Batch norm = *sab marks percentage me*', i='percent', tag='Desi example', say='Batch normalization, अब तीन papers में आ चुका है।', items=[
   dict(t='Har teacher alag scale: 10, 25, 100 me se', say='हर teacher अलग scale पे marks देती है, कोई दस में से, कोई सौ में से।'),
   dict(t='Compare karna mushkil', say='Principal को compare करना मुश्किल।'),

@@ -1,5 +1,5 @@
 V = dict(key='dl-u4', title='CNN and RNN', crumb='Semcrasher · Deep Learning · Unit 4', chapters=[
-dict(title='CNN architecture', short='CNN', q=['u4-q1'], slides=[
+dict(asked=5, title='CNN architecture', short='CNN', q=['u4-q1'], slides=[
  dict(k='title', tag='Unit 4 · Deep Learning', h='CNN aur *RNN*', sub='Images dekhne wala dimaag aur yaad rakhne wala dimaag', chips=['CNN', 'Famous CNNs', 'RNN', 'Vanishing gradient', 'LSTM / GRU'], i='scan-eye',
   say='Unit 4 में स्वागत है! आज दो दिमाग समझेंगे। एक जो images देखता है, CNN, और एक जो बातें याद रखता है, RNN। CNN architecture पाँच में से पाँच papers में आया है, तो ये पक्का है।'),
  dict(k='example', h='CNN = *station pe dost dhoondhna*', i='train-front', tag='Desi example', say='पहले CNN।', items=[
@@ -22,7 +22,7 @@ dict(title='CNN architecture', short='CNN', q=['u4-q1'], slides=[
   dict(t='Strong features rakhta hai', i='star', say='और सबसे strong features रखता है, कमज़ोर details हटाता है।'),
  ]),
 ]),
-dict(title='Famous CNNs', short='Famous CNNs', q=['u4-q2', 'u4-q7'], slides=[
+dict(asked=4, title='Famous CNNs', short='Famous CNNs', q=['u4-q2', 'u4-q7'], slides=[
  dict(k='compare', h='Phones ki history jaisa: *famous CNNs*', cols=['Network', 'Saal', 'Naya kya laaya'], say='अब famous CNNs। इसे mobile phones की history समझो।', items=[
   dict(t='LeNet-5', a='1998, Yann LeCun', b='CNN ka *blueprint*: conv, pool, shared weights', say='LeNet पाँच, 1998, Yann LeCun। Cheque पे लिखे digits पहचानता था। CNN का basic blueprint यहीं से। Keypad phone।'),
   dict(t='AlexNet', a='2012', b='*ReLU*, dropout, 2 GPUs, data augmentation', say='AlexNet, 2012। ImageNet competition जीता और deep learning की लहर शुरू। ReLU से training लगभग छह गुना तेज़, dropout, data augmentation, और दो GPUs। पहला बड़ा smartphone।'),
@@ -31,7 +31,7 @@ dict(title='Famous CNNs', short='Famous CNNs', q=['u4-q2', 'u4-q7'], slides=[
   dict(t='GoogLeNet', a='2014', b='Inception module, kam parameters', say='GoogLeNet, inception module, एक ही layer में अलग size के filters, कम parameters।'),
  ]),
 ]),
-dict(title='RNN aur BPTT', short='RNN & BPTT', q=['u4-q3', 'u4-q4'], slides=[
+dict(asked=3, title='RNN aur BPTT', short='RNN & BPTT', q=['u4-q3', 'u4-q4'], slides=[
  dict(k='example', h='RNN = *web series wala dost*', i='tv', tag='Desi example', say='अब RNN।', items=[
   dict(t='Feedforward dost: har episode *bhool ke* dekhta hai', say='एक दोस्त हर episode भूल के देखता है, कहानी समझ ही नहीं आती। ये feedforward network है।'),
   dict(t='RNN dost: har episode ke baad *summary yaad* rakhta hai', say='दूसरा दोस्त हर episode के बाद एक छोटा summary याद रखता है और अगले episode में use करता है। ये RNN है, इसके पास memory है।'),
@@ -44,7 +44,7 @@ dict(title='RNN aur BPTT', short='RNN & BPTT', q=['u4-q3', 'u4-q4'], slides=[
   dict(t='BPTT', d='Unroll karke time me peeche backprop', i='undo-2', say='Training BPTT से, यानी unroll करके time में पीछे backprop। Truncated BPTT हर बीस steps का ही analysis करता है, जैसे coach हर दस over पे review करे। तेज़, कम memory।'),
  ]),
 ]),
-dict(title='Vanishing aur exploding gradients', short='Vanishing grad', q=['u4-q5'], slides=[
+dict(asked=3, title='Vanishing aur exploding gradients', short='Vanishing grad', q=['u4-q5'], slides=[
  dict(k='example', h='*Chinese whispers* khela hai?', i='ear', tag='Desi example', say='Vanishing और exploding gradients, N25 में exploding अलग से पूछा था।', items=[
   dict(t='20 log line me, kaan me baat aage', say='बीस लोग line में, पहला कान में बात बोलता है और आख़िरी तक पहुँचते पहुँचते...'),
   dict(t='Ya toh baat *gayab* = vanishing', say='या तो बात गायब हो जाती है। ये vanishing gradient है।'),
@@ -57,7 +57,7 @@ dict(title='Vanishing aur exploding gradients', short='Vanishing grad', q=['u4-q
   dict(t='Ilaaj', a='ReLU, LSTM/GRU, batch norm, ResNet', b='*Gradient clipping*, L2, chhota learning rate', say='इलाज: vanishing के लिए ReLU, LSTM, batch norm, ResNet के shortcut। Exploding के लिए gradient clipping, यानी limit से बड़ा हो तो काट दो।'),
  ]),
 ]),
-dict(title='LSTM aur GRU', short='LSTM vs GRU', q=['u4-q6', 'u4-q8'], slides=[
+dict(asked=3, title='LSTM aur GRU', short='LSTM vs GRU', q=['u4-q6', 'u4-q8'], slides=[
  dict(k='example', h='LSTM = *diary wala dost*', i='notebook-pen', tag='Desi example', say='आख़िरी और सबसे important, LSTM और GRU। N25 में LSTM architecture भी अलग से आया।', items=[
   dict(t='Diary = *cell state*, lambi memory', say='LSTM के पास एक diary है, cell state, लंबी memory।'),
   dict(t='Forget gate: *purani faltu baat kaato*', say='Forget gate, पुरानी फ़ालतू बात काटो।'),

@@ -1,5 +1,5 @@
 V = dict(key='dl-u1', title='Neurons, MLP and feed-forward networks', crumb='Semcrasher · Deep Learning · Unit 1', chapters=[
-dict(title='Deep learning kya hai', short='DL vs ML', q=[], slides=[
+dict(asked=0, title='Deep learning kya hai', short='DL vs ML', q=[], slides=[
  dict(k='title', tag='Unit 1 · Deep Learning', h='Neurons, *MLP* aur feed-forward networks', sub='5 topics jo har paper me aate hain, ek ek karke, bilkul aasaan bhasha me', chips=['MP neuron', 'Sigmoid', 'Feed-forward', 'MLP', 'Backprop'], i='brain',
   say='नमस्ते दोस्तों! Deep Learning की Unit 1 में आपका स्वागत है। आज के पाँच topics हर paper में आते हैं, तो चाय रख लो, phone silent कर दो, और चलो शुरू करते हैं।'),
  dict(k='list', h='AI, ML aur *Deep Learning*', say='सबसे पहले, AI, Machine Learning और Deep Learning में फ़र्क क्या है? ये part a में चार marks का पक्का सवाल है।', items=[
@@ -9,7 +9,7 @@ dict(title='Deep learning kya hai', short='DL vs ML', q=[], slides=[
   dict(t='Kab kya', d='Kam data: ML. Bahut data + images, audio: DL', i='scale', say='पर हर जगह Deep Learning ज़रूरी नहीं। Data कम है तो simple ML ही काफ़ी है। Deep Learning को बहुत data और GPU चाहिए, ये महँगा शौक है।'),
  ]),
 ]),
-dict(title='McCulloch-Pitts aur sigmoid neuron', short='MP & sigmoid', q=['u1-q1', 'u1-q5'], slides=[
+dict(asked=4, title='McCulloch-Pitts aur sigmoid neuron', short='MP & sigmoid', q=['u1-q1', 'u1-q5'], slides=[
  dict(k='example', h='McCulloch-Pitts neuron, *1943*', i='users', tag='Desi example', say='अब चलते हैं पहले computational neuron पे, McCulloch-Pitts neuron, साल 1943।', items=[
   dict(t='Hostel ke 3 dost: raat ko *Supela chaat* chalein?', say='मान लो hostel में तीन दोस्त हैं और plan बन रहा है कि रात को सुपेला चाट खाने चलें।'),
   dict(t='Har dost: *haan = 1*, *nahi = 0*', say='हर दोस्त या तो हाँ बोलेगा, यानी एक, या ना बोलेगा, यानी ज़ीरो।'),
@@ -30,7 +30,7 @@ dict(title='McCulloch-Pitts aur sigmoid neuron', short='MP & sigmoid', q=['u1-q1
   dict(t='Problem', a='XOR nahi', b='Vanishing gradient', say='पर sigmoid की भी दिक्कत है, vanishing gradient। किनारों पे curve flat हो जाता है, तो सीखना slow।'),
  ]),
 ]),
-dict(title='Feed-forward vs feedback', short='Feed-forward', q=['u1-q2', 'u1-q6'], slides=[
+dict(asked=4, title='Feed-forward vs feedback', short='Feed-forward', q=['u1-q2', 'u1-q6'], slides=[
  dict(k='flow', h='Feed-forward network: *sirf aage*', say='अब feed forward neural network। इसे BSP की assembly line समझो। माल एक तरफ़ से आता है, हर station पे काम होता है, दूसरी तरफ़ से steel निकलता है। माल कभी पीछे नहीं जाता।', items=[
   dict(t='Input layer', d='Data aata hai, calculation nahi', say='Input layer data लाती है, खुद कोई calculation नहीं करती।'),
   dict(t='Weighted sum + bias', d='Har hidden neuron', say='Hidden layer का हर neuron inputs को weights से multiply करता है, जोड़ता है, bias add करता है।'),
@@ -46,7 +46,7 @@ dict(title='Feed-forward vs feedback', short='Feed-forward', q=['u1-q2', 'u1-q6'
   dict(t='Example', a='MLP, CNN', b='RNN, LSTM, Hopfield', say='Examples: MLP और CNN feed forward हैं, RNN और LSTM feedback। Exam में दोनों के diagram बनाना, feedback में loop वाला arrow ज़रूर।'),
  ]),
 ]),
-dict(title='Multilayer perceptron', short='MLP', q=['u1-q4'], slides=[
+dict(asked=4, title='Multilayer perceptron', short='MLP', q=['u1-q4'], slides=[
  dict(k='example', h='Ek perceptron sirf *seedhi line* kheenchta hai', i='map', tag='Desi example', say='अब Multilayer Perceptron, यानी MLP।', items=[
   dict(t='Bhilai ke map pe *Sector 6* aur *Sector 7* ke ghar alag karne hain', say='सोचो भिलाई के map पे Sector 6 और Sector 7 के घर अलग करने हैं, पर घर आपस में mixed हैं।'),
   dict(t='Ek seedhi line se nahi hoga', say='एक सीधी line से ये काम नहीं होगा। अकेला perceptron बस यही कर सकता है, बेचारा।'),
@@ -60,7 +60,7 @@ dict(title='Multilayer perceptron', short='MLP', q=['u1-q4'], slides=[
   dict(t='Limitations', d='Zyada parameters, overfitting, black box', i='circle-alert', say='Limitations: parameters बहुत, overfitting का खतरा, और समझना मुश्किल कि अंदर क्या हो रहा है।'),
  ]),
 ]),
-dict(title='Backpropagation aur training', short='Backprop', q=['u1-q3', 'u1-q7'], slides=[
+dict(asked=4, title='Backpropagation aur training', short='Backprop', q=['u1-q3', 'u1-q7'], slides=[
  dict(k='example', h='Backprop = *post-match analysis*', i='trophy', tag='Desi example', say='अब Backpropagation। Unit 1 का सबसे भारी topic, पर story से आसान है।', items=[
   dict(t='Team match haar gayi', say='तुम्हारी cricket team match हार गई।'),
   dict(t='Coach result se *peeche ki taraf* jaata hai', say='Coach result से शुरू करके पीछे की तरफ़ जाता है।'),

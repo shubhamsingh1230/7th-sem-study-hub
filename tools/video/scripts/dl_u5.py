@@ -1,5 +1,5 @@
 V = dict(key='dl-u5', title='Applications of deep learning', crumb='Semcrasher · Deep Learning · Unit 5', chapters=[
-dict(title='Video analytics', short='Video analytics', q=['u5-q1'], slides=[
+dict(asked=5, title='Video analytics', short='Video analytics', q=['u5-q1'], slides=[
  dict(k='title', tag='Unit 5 · Deep Learning', h='Deep learning ke *applications*', sub='Theory ho gayi, ab dekhte hain yeh sab asli duniya me kahan chalta hai', chips=['Video analytics', 'Image tasks', 'NLP', 'Tokenization', 'Speech'], i='rocket',
   say='Unit 5, last unit! अब तक theory पढ़ी, अब देखते हैं ये सब असली दुनिया में कहाँ चलता है। ये unit सबसे scoring है, तो ध्यान से।'),
  dict(k='example', h='Video analytics = *traffic camera jo khud challan kaate*', i='cctv', tag='Desi example', say='पहला, video analytics।', items=[
@@ -16,7 +16,7 @@ dict(title='Video analytics', short='Video analytics', q=['u5-q1'], slides=[
   dict(t='Alert', d='Turant alarm', say='कुछ गलत हो तो तुरंत alert। Applications: security, traffic, retail, sports।'),
  ]),
 ]),
-dict(title='Image classification, detection, segmentation', short='Image tasks', q=['u5-q2', 'u5-q8'], slides=[
+dict(asked=5, title='Image classification, detection, segmentation', short='Image tasks', q=['u5-q2', 'u5-q8'], slides=[
  dict(k='compare', h='Ek photo: *gaay aur do kutte*', cols=['Task', 'Sawaal', 'Output'], say='अब image के तीन काम। एक photo सोचो जिसमें सड़क पे एक गाय और दो कुत्ते हैं।', items=[
   dict(t='Classification', a='Photo me *kya* hai?', b='Ek label: "dog"', say='Classification पूछता है, photo में क्या है। Answer, dog। पूरी photo का एक label।'),
   dict(t='Detection', a='*Kya aur kahan*?', b='Har object pe box + label', say='Detection पूछता है, क्या और कहाँ। हर कुत्ते और गाय के around box। Models, YOLO जो बहुत तेज़ है, और Faster R CNN।'),
@@ -30,7 +30,7 @@ dict(title='Image classification, detection, segmentation', short='Image tasks',
   dict(t='Beech me knowledge base', i='database', say='और बीच में knowledge base, जो सबको guide करता है।'),
  ]),
 ]),
-dict(title='NLP aur tokenization', short='NLP', q=['u5-q3', 'u5-q6'], slides=[
+dict(asked=5, title='NLP aur tokenization', short='NLP', q=['u5-q3', 'u5-q6'], slides=[
  dict(k='example', h='NLP = *insaan aur computer ka translator*', i='languages', tag='Desi example', say='अब NLP, Natural Language Processing।', items=[
   dict(t='"Kal Raipur me baarish hogi kya?"', say='तुम Google Assistant से पूछते हो, कल रायपुर में बारिश होगी क्या?'),
   dict(t='Computer sirf *numbers* samajhta hai', say='Computer सिर्फ़ numbers समझता है, हमारी भाषा नहीं।'),
@@ -52,7 +52,7 @@ dict(title='NLP aur tokenization', short='NLP', q=['u5-q3', 'u5-q6'], slides=[
   dict(t='Application 3: sentiment analysis', i='smile', say='तीन, sentiment analysis, review अच्छा है या बुरा। बस sarcasm पकड़ना अभी भी मुश्किल है, जैसे वाह, क्या service है!'),
  ]),
 ]),
-dict(title='Speech recognition', short='Speech', q=['u5-q4', 'u5-q7'], slides=[
+dict(asked=4, title='Speech recognition', short='Speech', q=['u5-q4', 'u5-q7'], slides=[
  dict(k='example', h='Kharab network wala *phone call*', i='phone', tag='Desi example', say='आख़िरी topic, speech recognition।', items=[
   dict(t='Dost ki aadhi awaaz aati hai', say='Network खराब है, दोस्त की आधी आवाज़ आती है।'),
   dict(t='Kaan: *kaunse sounds* = acoustic model', say='कान बताता है कौन से sounds सुने। ये acoustic model है।'),

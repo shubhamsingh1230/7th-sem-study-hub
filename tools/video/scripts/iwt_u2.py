@@ -1,5 +1,5 @@
 V = dict(key='iwt-u2', title='HTML, CSS and JavaScript', crumb='Semcrasher · IWT · Unit 2', chapters=[
-dict(title='CSS: syntax aur selectors', short='CSS', q=['u2-q1', 'u2-q6'], slides=[
+dict(asked=7, title='CSS: syntax aur selectors', short='CSS', q=['u2-q1', 'u2-q6'], slides=[
  dict(k='title', tag='Unit 2 · IWT', h='HTML, CSS aur JavaScript', sub='Ghar ka dhaancha, paint aur dimaag',
   say='IWT की Unit 2 में स्वागत है! आज web page के तीन हिस्से। HTML घर का ढाँचा, CSS उसका paint, और JavaScript उसका दिमाग। CSS इस subject का सबसे repeated topic है, छह बार आ चुका है।'),
  dict(k='example', h='HTML = *dhaancha*, CSS = *paint*', tag='Desi example', say='पहले CSS।', items=[
@@ -20,7 +20,7 @@ dict(title='CSS: syntax aur selectors', short='CSS', q=['u2-q1', 'u2-q6'], slide
   dict(t='Priority', a='Inline > internal > external', b='Yahi cascading hai', say='और clash हो तो inline जीतता है, फिर internal, फिर external। यही cascading है।'),
  ]),
 ]),
-dict(title='HTML tags aur lists', short='HTML & lists', q=['u2-q7', 'u2-q2'], slides=[
+dict(asked=6, title='HTML tags aur lists', short='HTML & lists', q=['u2-q7', 'u2-q2'], slides=[
  dict(k='list', h='HTML formatting tags', say='HTML formatting tags। WhatsApp में star लगा के bold करते हो ना? HTML में tags से।', items=[
   dict(t='Physical: <b> <i> <u>', d='Sirf look', say='Physical tags, b, i, u, सिर्फ़ look बदलते हैं।'),
   dict(t='Logical: <strong> <em> <mark>', d='Look + matlab (SEO)', say='Logical tags, strong, em, mark। Look भी, meaning भी, Google भी समझता है।'),
@@ -33,7 +33,7 @@ dict(title='HTML tags aur lists', short='HTML & lists', q=['u2-q7', 'u2-q2'], sl
   dict(t='Description', a='<dl> <dt> <dd>', b='Term + matlab, glossary', say='Description list, dl, term और उसका मतलब। Exam में code के साथ output भी दिखाना।'),
  ]),
 ]),
-dict(title='JavaScript events aur programs', short='JS events', q=['u2-q3', 'u2-q8', 'u2-q9'], slides=[
+dict(asked=4, title='JavaScript events aur programs', short='JS events', q=['u2-q3', 'u2-q8', 'u2-q9'], slides=[
  dict(k='example', h='Event = *ghanti dabana*', tag='Desi example', say='अब JavaScript events।', items=[
   dict(t='Koi darwaze ki ghanti dabata hai = *event*', say='कोई दरवाज़े की घंटी दबाता है, ये event है।'),
   dict(t='Andar ghanti bajti hai = *event handler*', say='अंदर घंटी बजती है, ये event handler का काम है।'),
@@ -59,7 +59,7 @@ dict(title='JavaScript events aur programs', short='JS events', q=['u2-q3', 'u2-
   dict(t='n baar repeat', d='0 1 1 2 3 5 8 13...', say='n बार repeat। Output, ज़ीरो, एक, एक, दो, तीन, पाँच, आठ।'),
  ]),
 ]),
-dict(title='DOM aur DSO', short='DOM & DSO', q=['u2-q4'], slides=[
+dict(asked=4, title='DOM aur DSO', short='DOM & DSO', q=['u2-q4'], slides=[
  dict(k='example', h='DOM = *web page ka family tree*', tag='Desi example', say='DOM, Document Object Model।', items=[
   dict(t='Upar dada ji, neeche bachche, phir unke bachche', say='Family tree सोचो, ऊपर दादा जी, नीचे बच्चे।'),
   dict(t='document → html → head, body → tags', say='Browser page को ऐसे ही tree बनाता है। Document, फिर html, फिर head और body।'),
@@ -67,7 +67,7 @@ dict(title='DOM aur DSO', short='DOM & DSO', q=['u2-q4'], slides=[
   dict(t='DSO: data file ko page se *jodna*', say='और DSO, Data Source Object, पुराना तरीका जो CSV या XML file को page के elements से जोड़ देता था। आज इसकी जगह AJAX और fetch।'),
  ]),
 ]),
-dict(title='CGI, applets, ActiveX, JavaScript', short='CGI vs JS', q=['u2-q5'], slides=[
+dict(asked=2, title='CGI, applets, ActiveX, JavaScript', short='CGI vs JS', q=['u2-q5'], slides=[
  dict(k='compare', h='Dynamic page banane ke tareeke', cols=['Tech', 'Kahan chalta', 'Haal'], say='आख़िरी, dynamic pages के चार तरीके। घर तक खाना पहुँचाने जैसा।', items=[
   dict(t='CGI', a='Server, har request pe naya process', b='Slow, jaise har order pe naya chef', say='CGI, हर request पे server नया program चलाता है। जैसे हर order पे नया chef बुलाना। Slow।'),
   dict(t='Java Applet', a='Browser me JVM plugin', b='Heavy, ab band', say='Applet, घर पे पूरा kitchen भेज दो। भारी, अब band।'),

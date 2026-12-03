@@ -1,5 +1,5 @@
 V = dict(key='iwt-u1', title='Internet, protocols and addressing', crumb='Semcrasher · IWT · Unit 1', chapters=[
-dict(title='IP addresses aur classes', short='IP classes', q=['u1-q1', 'u1-q6'], slides=[
+dict(asked=6, title='IP addresses aur classes', short='IP classes', q=['u1-q1', 'u1-q6'], slides=[
  dict(k='title', tag='Unit 1 · Internet & Web Technology', h='Internet, *protocols* aur addressing', sub='Internet ka address system, delivery boys aur building ke floors', chips=['IP classes', 'IPv4 vs IPv6', 'TCP vs UDP', 'Three-tier', 'DNS, JSP/ASP'], i='globe',
   say='IWT की Unit 1 में स्वागत है। आज समझेंगे कि internet पे हर device का पता कैसे होता है, data कैसे पहुँचता है, और websites कैसे बनती हैं। सब कुछ रोज़ की ज़िंदगी से।'),
  dict(k='example', h='IP address = *internet pe ghar ka pata*', i='map-pin', tag='Desi example', say='सबसे पक्का topic, IP address की classes। पाँच में से पाँच papers में।', items=[
@@ -21,7 +21,7 @@ dict(title='IP addresses aur classes', short='IP classes', q=['u1-q1', 'u1-q6'],
   dict(t='Kyun IPv6 behtar', a='NAT chahiye', b='Simple header, IPsec, auto-config', say='IPv6 क्यों बेहतर? Simple header, security built in, device खुद अपना address बना लेता है, और NAT की ज़रूरत नहीं।'),
  ]),
 ]),
-dict(title='TCP vs UDP', short='TCP vs UDP', q=['u1-q2', 'u1-q7', 'u1-q8'], slides=[
+dict(asked=4, title='TCP vs UDP', short='TCP vs UDP', q=['u1-q2', 'u1-q7', 'u1-q8'], slides=[
  dict(k='example', h='TCP = *Speed Post*, UDP = *pamphlet*', i='package', tag='Desi example', say='अब TCP और UDP।', items=[
   dict(t='TCP: address confirm, har parcel ka number, *receipt*, kho gaya toh dobara', say='TCP Speed Post है। पहले address confirm, हर parcel का number, पहुँचने पे receipt, खो गया तो दोबारा। पक्का, पर थोड़ा slow।'),
   dict(t='UDP: auto se *pamphlet phenkna*', say='UDP auto से pamphlet फेंकना है। फेंक दिए, किसी को मिला या नहीं, कोई tension नहीं। बहुत तेज़, पर guarantee नहीं।'),
@@ -40,7 +40,7 @@ dict(title='TCP vs UDP', short='TCP vs UDP', q=['u1-q2', 'u1-q7', 'u1-q8'], slid
   dict(t='Network access', d='Ethernet, WiFi: asli wire', say='Network access layer, ट्रक जो असल में ले जाता है। Ethernet, WiFi।'),
  ]),
 ]),
-dict(title='Three-tier architecture', short='Three-tier', q=['u1-q3'], slides=[
+dict(asked=4, title='Three-tier architecture', short='Three-tier', q=['u1-q3'], slides=[
  dict(k='flow', h='Three-tier = *restaurant*', say='Three tier web architecture। इसे restaurant समझो।', items=[
   dict(t='Presentation tier', d='Browser: HTML, CSS, JS = table aur menu', say='Presentation tier, customer table पे menu देखता है। यानी browser, HTML, CSS, JavaScript।'),
   dict(t='Application tier', d='Server: business logic = kitchen', say='Application tier, kitchen जहाँ order process होता है। Web server, PHP, Java, Node।'),
@@ -53,7 +53,7 @@ dict(title='Three-tier architecture', short='Three-tier', q=['u1-q3'], slides=[
   dict(t='Reuse', d='Ek logic web + mobile dono', i='repeat', say='और एक ही logic web और mobile app दोनों use करें।'),
  ]),
 ]),
-dict(title='DNS', short='DNS', q=['u1-q5'], slides=[
+dict(asked=3, title='DNS', short='DNS', q=['u1-q5'], slides=[
  dict(k='example', h='DNS = *internet ki phonebook*', i='book-user', tag='Desi example', say='DNS, Domain Name System।', items=[
   dict(t='Phone me dost ka *naam* save, number yaad nahi', say='तुम्हारे phone में दोस्तों के नाम save हैं, number याद नहीं रखते।'),
   dict(t='Tum likhte ho *google.com*', say='वैसे ही तुम google dot com लिखते हो।'),
@@ -67,7 +67,7 @@ dict(title='DNS', short='DNS', q=['u1-q5'], slides=[
   dict(t='Authoritative', d='Asli IP', say='Authoritative server असली IP देता है, और answer cache हो जाता है।'),
  ]),
 ]),
-dict(title='JSP, ASP aur J2EE', short='JSP / ASP', q=['u1-q4'], slides=[
+dict(asked=2, title='JSP, ASP aur J2EE', short='JSP / ASP', q=['u1-q4'], slides=[
  dict(k='compare', h='Server-side *kitchens*', cols=['Point', 'JSP / J2EE', 'ASP'], say='आख़िरी topic, N25 में आया, JSP, ASP और J2EE। College portal पे हर student को अपना result दिखता है। ये page server पे तुरंत बनता है। ये technologies वही kitchen हैं।', items=[
   dict(t='Company', a='Sun / Oracle (Java)', b='Microsoft', say='JSP और J2EE Java वाली, Oracle की। ASP Microsoft की।'),
   dict(t='Kaise', a='HTML me Java, servlet ban ke chalta', b='HTML + VBScript, IIS pe', say='JSP में HTML के अंदर Java, पहली बार servlet बन के compile होता है। ASP में HTML के साथ VBScript, IIS server पे।'),

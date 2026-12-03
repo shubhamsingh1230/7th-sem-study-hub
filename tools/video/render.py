@@ -114,7 +114,7 @@ def seg(text, gap):
 ch_meta = []
 for ci, ch in enumerate(V['chapters']):
     CUR_CH[0] = ci
-    asked = max([ASKED.get(q, 0) for q in ch.get('q', [])] or [0])
+    asked = ch.get('asked') or max([ASKED.get(q, 0) for q in ch.get('q', [])] or [0])
     short = ch.get('short') or ch['title'][:16]
     ch_meta.append(dict(title=ch['title'], short=short, asked=asked))
     first = True
