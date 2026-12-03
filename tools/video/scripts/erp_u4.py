@@ -7,9 +7,7 @@ V = {
    "asked": 5,
    "title": "Critical success aur failure factors",
    "short": "CSF",
-   "q": [
-    "u4-q1"
-   ],
+   "q": ["u4-q1"],
    "slides": [
     {
      "k": "title",
@@ -122,9 +120,7 @@ V = {
    "asked": 4,
    "title": "Cloud computing",
    "short": "Cloud",
-   "q": [
-    "u4-q2"
-   ],
+   "q": ["u4-q2"],
    "slides": [
     {
      "k": "example",
@@ -209,9 +205,7 @@ V = {
    "asked": 5,
    "title": "Future trends",
    "short": "Trends",
-   "q": [
-    "u4-q5"
-   ],
+   "q": ["u4-q5"],
    "slides": [
     {
      "k": "list",
@@ -269,10 +263,7 @@ V = {
    "asked": 3,
    "title": "Extended ERP aur add-ons",
    "short": "Extended ERP",
-   "q": [
-    "u4-q3",
-    "u4-q6"
-   ],
+   "q": ["u4-q3"],
    "slides": [
     {
      "k": "example",
@@ -326,9 +317,7 @@ V = {
    "asked": 3,
    "title": "Wireless technologies",
    "short": "Wireless",
-   "q": [
-    "u4-q4"
-   ],
+   "q": ["u4-q4"],
    "slides": [
     {
      "k": "list",

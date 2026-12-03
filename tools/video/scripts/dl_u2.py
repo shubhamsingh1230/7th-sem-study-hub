@@ -1,5 +1,5 @@
 V = dict(key='dl-u2', title='Optimization, activation, PCA and SVD', crumb='Semcrasher · Deep Learning · Unit 2', chapters=[
-dict(asked=5, title='Gradient descent ke variants', short='Gradient descent', q=['u2-q2', 'u2-q6', 'u2-q7'], slides=[
+dict(asked=5, title='Gradient descent ke variants', short='Gradient descent', q=["u2-q2"], slides=[
  dict(k='title', tag='Unit 2 · Deep Learning', h='Optimization, *activation*, PCA aur SVD', sub='Gradient descent se SVD tak, bina formula ke dar ke', chips=['Gradient descent', 'Activation', 'Parameters', 'PCA', 'SVD'], i='mountain',
   say='Unit 2 में आपका स्वागत है! आज gradient descent, activation functions, parameters, PCA और SVD। Formula से डरना नहीं, आज हम सब कुछ story से समझेंगे।'),
  dict(k='example', h='Gradient descent = *andhere me pahadi se utarna*', i='mountain', tag='Desi example', say='सबसे repeated topic, gradient descent।', items=[
@@ -19,7 +19,7 @@ dict(asked=5, title='Gradient descent ke variants', short='Gradient descent', q=
   dict(t='NAG (Nesterov)', d='Pehle aage dekho, phir kadam', i='eye', say='NAG, momentum का smart version। पहले देखो कि आगे कहाँ पहुँचोगे, वहाँ का gradient लो, फिर कदम। यानी brake पहले से लगाना, overshoot कम।'),
  ]),
 ]),
-dict(asked=5, title='Activation functions', short='Activation', q=['u2-q3'], slides=[
+dict(asked=5, title='Activation functions', short='Activation', q=["u2-q3"], slides=[
  dict(k='punch', h='Activation function = *masala*', sub='Bina iske 100 layers bhi sirf seedhi line sochti hain', say='Activation function को सब्ज़ी का मसाला समझो। बिना मसाले के कितना भी पकाओ, स्वाद एक ही। बिना activation के सौ layers भी एक सीधी line ही सोचेंगी।'),
  dict(k='list', h='Activation ke *types*', say='अब types, और हर एक की range और use।', items=[
   dict(t='Sigmoid', d='0 se 1, probability; problem: vanishing gradient', i='activity', say='Sigmoid: ज़ीरो से एक, probability के लिए। पर किनारों पे flat, तो vanishing gradient।'),
@@ -29,7 +29,7 @@ dict(asked=5, title='Activation functions', short='Activation', q=['u2-q3'], sli
   dict(t='Softmax', d='Output layer, multi-class probabilities, total 1', i='pie-chart', say='Softmax: output layer में, कई classes की probabilities, जिनका total एक। जैसे cat सत्तर percent, dog बीस, गाय दस।'),
  ]),
 ]),
-dict(asked=4, title='Parameters vs hyperparameters', short='Parameters', q=['u2-q4'], slides=[
+dict(asked=4, title='Parameters vs hyperparameters', short='Parameters', q=["u2-q4"], slides=[
  dict(k='example', h='Chai banana seekh rahe ho', i='coffee', tag='Desi example', say='Parameters और hyperparameters। पाँच में से चार papers में आया है, free marks।', items=[
   dict(t='Kitni cheeni, kitni patti: *chakh ke khud seekhte ho* = parameters', say='चाय में कितनी चीनी और कितनी पत्ती, ये तुम चख के खुद सीखते हो। ये parameters हैं।'),
   dict(t='Gas kitni tez, kitni der ubaalna: *pehle se decide* = hyperparameters', say='पर गैस कितनी तेज़ और कितनी देर उबालना, ये पहले से decide करते हो। ये hyperparameters हैं।'),
@@ -41,7 +41,7 @@ dict(asked=4, title='Parameters vs hyperparameters', short='Parameters', q=['u2-
   dict(t='Tuning', a='Gradient descent', b='Grid search, random search', say='Hyperparameters tune करते हैं grid search या random search से, validation set पे check करके।'),
  ]),
 ]),
-dict(asked=5, title='PCA', short='PCA', q=['u2-q1'], slides=[
+dict(asked=5, title='PCA', short='PCA', q=["u2-q1"], slides=[
  dict(k='example', h='10 subjects ke marks, *2 smart columns*', i='bar-chart-3', tag='Desi example', say='अब PCA, Principal Component Analysis।', items=[
   dict(t='100 students, 10 subjects ke marks: dimaag ghoom gaya', say='सौ students, दस subjects के marks। दस columns देख के दिमाग घूम जाएगा।'),
   dict(t='Theory wale subjects saath me upar-neeche hote hain', say='पर शायद सारे theory वाले subjects साथ में ऊपर नीचे होते हैं, और सारे practical वाले साथ में।'),
@@ -55,7 +55,7 @@ dict(asked=5, title='PCA', short='PCA', q=['u2-q1'], slides=[
   dict(t='Project karo', d='Naye axes pe data', say='पाँचवाँ, data को इन नए axes पे project करो। PC1 सबसे ज़्यादा फैलाव वाली direction है।'),
  ]),
 ]),
-dict(asked=4, title='SVD', short='SVD', q=['u2-q5'], slides=[
+dict(asked=4, title='SVD', short='SVD', q=["u2-q5"], slides=[
  dict(k='example', h='SVD = *ghumao, kheencho, ghumao*', i='circle-dot', tag='Desi example', say='Unit 2 का आख़िरी topic, SVD, Singular Value Decomposition।', items=[
   dict(t='Rangoli ka circle stencil lo', say='रंगोली का गोल stencil सोचो।'),
   dict(t='Ghumaya, ek taraf kheencha = *ellipse*, phir ghuma diya', say='पहले घुमाया, फिर एक तरफ़ से खींचा तो ellipse बन गया, फिर ellipse को घुमा दिया।'),

@@ -7,11 +7,7 @@ V = {
    "asked": 5,
    "title": "DTD: attributes aur entities",
    "short": "DTD",
-   "q": [
-    "u3-q1",
-    "u3-q6",
-    "u3-q7"
-   ],
+   "q": ["u3-q1"],
    "slides": [
     {
      "k": "title",
@@ -97,9 +93,7 @@ V = {
    "asked": 4,
    "title": "XML vs HTML",
    "short": "XML vs HTML",
-   "q": [
-    "u3-q2"
-   ],
+   "q": ["u3-q2"],
    "slides": [
     {
      "k": "compare",
@@ -168,9 +162,7 @@ V = {
    "asked": 4,
    "title": "XML file aur well-formed rules",
    "short": "XML file",
-   "q": [
-    "u3-q3"
-   ],
+   "q": ["u3-q3"],
    "slides": [
     {
      "k": "list",
@@ -228,10 +220,7 @@ V = {
    "asked": 3,
    "title": "Namespaces aur XML Schema",
    "short": "NS & XSD",
-   "q": [
-    "u3-q4",
-    "u3-q5"
-   ],
+   "q": ["u3-q4", "u3-q5"],
    "slides": [
     {
      "k": "example",
@@ -314,9 +303,7 @@ V = {
    "asked": 2,
    "title": "XML DOM aur parsers",
    "short": "XML DOM",
-   "q": [
-    "u3-q8"
-   ],
+   "q": ["u3-q3"],
    "slides": [
     {
      "k": "compare",

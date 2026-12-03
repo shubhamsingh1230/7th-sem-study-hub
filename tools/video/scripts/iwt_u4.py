@@ -7,10 +7,7 @@ V = {
    "asked": 6,
    "title": "EDI aur e-payments",
    "short": "EDI & payments",
-   "q": [
-    "u4-q1",
-    "u4-q7"
-   ],
+   "q": ["u4-q1"],
    "slides": [
     {
      "k": "title",
@@ -113,9 +110,7 @@ V = {
    "asked": 6,
    "title": "Virus aur uske types",
    "short": "Viruses",
-   "q": [
-    "u4-q2"
-   ],
+   "q": ["u4-q2"],
    "slides": [
     {
      "k": "example",
@@ -193,9 +188,7 @@ V = {
    "asked": 6,
    "title": "Firewall",
    "short": "Firewall",
-   "q": [
-    "u4-q3"
-   ],
+   "q": ["u4-q3"],
    "slides": [
     {
      "k": "example",
@@ -269,10 +262,7 @@ V = {
    "asked": 4,
    "title": "Security threats",
    "short": "Threats",
-   "q": [
-    "u4-q4",
-    "u4-q8"
-   ],
+   "q": ["u4-q4"],
    "slides": [
     {
      "k": "compare",
@@ -310,9 +300,7 @@ V = {
    "asked": 2,
    "title": "AAA",
    "short": "AAA",
-   "q": [
-    "u4-q5"
-   ],
+   "q": ["u4-q5"],
    "slides": [
     {
      "k": "example",

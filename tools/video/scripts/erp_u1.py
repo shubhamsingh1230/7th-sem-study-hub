@@ -7,10 +7,7 @@ V = {
    "asked": 4,
    "title": "ERP kya hai aur evolution",
    "short": "Evolution",
-   "q": [
-    "u1-q4",
-    "u1-q6"
-   ],
+   "q": ["u1-q4"],
    "slides": [
     {
      "k": "title",
@@ -162,9 +159,7 @@ V = {
    "asked": 4,
    "title": "Direct aur indirect benefits",
    "short": "Benefits",
-   "q": [
-    "u1-q2"
-   ],
+   "q": ["u1-q2"],
    "slides": [
     {
      "k": "compare",
@@ -247,9 +242,7 @@ V = {
    "asked": 5,
    "title": "Cross-functional integrated ERP",
    "short": "Cross-functional",
-   "q": [
-    "u1-q1"
-   ],
+   "q": ["u1-q1"],
    "slides": [
     {
      "k": "compare",
@@ -310,9 +303,7 @@ V = {
    "asked": 5,
    "title": "SAP",
    "short": "SAP",
-   "q": [
-    "u1-q3"
-   ],
+   "q": ["u1-q3"],
    "slides": [
     {
      "k": "list",
@@ -388,9 +379,7 @@ V = {
    "asked": 2,
    "title": "Fundamental technology",
    "short": "Technology",
-   "q": [
-    "u1-q5"
-   ],
+   "q": ["u1-q5"],
    "slides": [
     {
      "k": "list",

@@ -7,10 +7,7 @@ V = {
    "asked": 6,
    "title": "Website hosting",
    "short": "Hosting",
-   "q": [
-    "u5-q1",
-    "u5-q6"
-   ],
+   "q": ["u5-q1"],
    "slides": [
     {
      "k": "title",
@@ -120,10 +117,7 @@ V = {
    "asked": 6,
    "title": "FTP aur FTP servers",
    "short": "FTP",
-   "q": [
-    "u5-q2",
-    "u5-q7"
-   ],
+   "q": ["u5-q2"],
    "slides": [
     {
      "k": "example",
@@ -212,9 +206,7 @@ V = {
    "asked": 4,
    "title": "Telnet",
    "short": "Telnet",
-   "q": [
-    "u5-q3"
-   ],
+   "q": ["u5-q3"],
    "slides": [
     {
      "k": "list",
@@ -248,9 +240,7 @@ V = {
    "asked": 3,
    "title": "Search engine registration",
    "short": "SEO",
-   "q": [
-    "u5-q4"
-   ],
+   "q": ["u5-q4"],
    "slides": [
     {
      "k": "flow",
@@ -285,9 +275,7 @@ V = {
    "asked": 2,
    "title": "Usenet aur IRC",
    "short": "Usenet & IRC",
-   "q": [
-    "u5-q5"
-   ],
+   "q": ["u5-q5"],
    "slides": [
     {
      "k": "compare",

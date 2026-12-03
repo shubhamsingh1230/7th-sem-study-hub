@@ -7,10 +7,7 @@ V = {
    "asked": 5,
    "title": "Implementation life cycle",
    "short": "Life cycle",
-   "q": [
-    "u3-q1",
-    "u3-q7"
-   ],
+   "q": ["u3-q1"],
    "slides": [
     {
      "k": "title",
@@ -114,9 +111,7 @@ V = {
    "asked": 5,
    "title": "Vendors, consultants, end-users",
    "short": "Vendors",
-   "q": [
-    "u3-q2"
-   ],
+   "q": ["u3-q2"],
    "slides": [
     {
      "k": "compare",
@@ -174,10 +169,7 @@ V = {
    "asked": 4,
    "title": "Post-implementation issues",
    "short": "Post-ERP",
-   "q": [
-    "u3-q3",
-    "u3-q6"
-   ],
+   "q": ["u3-q3"],
    "slides": [
     {
      "k": "example",
@@ -255,9 +247,7 @@ V = {
    "asked": 2,
    "title": "Hidden costs",
    "short": "Hidden costs",
-   "q": [
-    "u3-q4"
-   ],
+   "q": ["u3-q4"],
    "slides": [
     {
      "k": "list",
@@ -312,9 +302,7 @@ V = {
    "asked": 1,
    "title": "Failure ke reasons",
    "short": "Failures",
-   "q": [
-    "u3-q5"
-   ],
+   "q": ["u3-q5"],
    "slides": [
     {
      "k": "example",

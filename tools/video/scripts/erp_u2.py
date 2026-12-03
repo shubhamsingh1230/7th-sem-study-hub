@@ -7,9 +7,7 @@ V = {
    "asked": 6,
    "title": "BPR: evolution aur failures",
    "short": "BPR",
-   "q": [
-    "u2-q1"
-   ],
+   "q": ["u2-q1"],
    "slides": [
     {
      "k": "title",
@@ -118,9 +116,7 @@ V = {
    "asked": 5,
    "title": "BPR ke 7 steps",
    "short": "BPR steps",
-   "q": [
-    "u2-q6"
-   ],
+   "q": ["u2-q1"],
    "slides": [
     {
      "k": "flow",
@@ -191,9 +187,7 @@ V = {
    "asked": 5,
    "title": "BPR aur ERP ka rishta",
    "short": "BPR + ERP",
-   "q": [
-    "u2-q7"
-   ],
+   "q": ["u2-q1"],
    "slides": [
     {
      "k": "example",
@@ -270,9 +264,7 @@ V = {
    "asked": 4,
    "title": "ERP modules",
    "short": "Modules",
-   "q": [
-    "u2-q2"
-   ],
+   "q": ["u2-q2"],
    "slides": [
     {
      "k": "list",
@@ -335,11 +327,7 @@ V = {
    "asked": 4,
    "title": "ERP solutions aur SMEs",
    "short": "Solutions",
-   "q": [
-    "u2-q4",
-    "u2-q3",
-    "u2-q5"
-   ],
+   "q": ["u2-q4", "u2-q3", "u2-q5"],
    "slides": [
     {
      "k": "compare",

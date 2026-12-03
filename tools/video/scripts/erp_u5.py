@@ -7,10 +7,7 @@ V = {
    "asked": 4,
    "title": "SCM aur CRM",
    "short": "SCM & CRM",
-   "q": [
-    "u5-q1",
-    "u5-q6"
-   ],
+   "q": ["u5-q1"],
    "slides": [
     {
      "k": "title",
@@ -127,10 +124,7 @@ V = {
    "asked": 4,
    "title": "DSS aur EIS",
    "short": "DSS & EIS",
-   "q": [
-    "u5-q2",
-    "u5-q7"
-   ],
+   "q": ["u5-q2"],
    "slides": [
     {
      "k": "example",
@@ -207,9 +201,7 @@ V = {
    "asked": 4,
    "title": "ERP aur e-commerce",
    "short": "E-commerce",
-   "q": [
-    "u5-q3"
-   ],
+   "q": ["u5-q3"],
    "slides": [
     {
      "k": "flow",
@@ -271,10 +263,7 @@ V = {
    "asked": 4,
    "title": "ERP vs MIS",
    "short": "ERP vs MIS",
-   "q": [
-    "u5-q4",
-    "u5-q5"
-   ],
+   "q": ["u5-q4", "u5-q5"],
    "slides": [
     {
      "k": "compare",
@@ -345,9 +334,7 @@ V = {
    "asked": 1,
    "title": "ERP aur organisational culture",
    "short": "Culture",
-   "q": [
-    "u5-q8"
-   ],
+   "q": ["u5-q4"],
    "slides": [
     {
      "k": "example",
